@@ -1,6 +1,6 @@
 # PoolScout — Solana New-Pool Risk Brief
 
-**Captured:** 2026-12-07T10:06:23.016Z · **Pool source:** Coingecko Onchain Megafilter (Analyst plan) + GeckoTerminal networks/solana/new_pools · **Candidates screened:** 60 · **Dropped as traps:** 23 · **On the watchlist:** 37
+**Captured:** 2026-12-07T10:14:35.087Z · **Pool source:** Coingecko Onchain Megafilter (Analyst plan) + GeckoTerminal networks/solana/new_pools · **Candidates screened:** 60 · **Dropped as traps:** 18 · **On the watchlist:** 42
 
 PoolScout is an autonomous screening agent: it pulls the newest Solana pools from Coingecko's onchain data, scores each one with a transparent heuristic (liquidity, age, trader count, volume, buy/sell balance, token-info signals), drops obvious traps, and publishes this brief. **The score is a relative heuristic for brand-new pools — even the top band is high-risk in absolute terms. This is not financial advice.**
 
@@ -8,214 +8,234 @@ PoolScout is an autonomous screening agent: it pulls the newest Solana pools fro
 
 ### CLAUDIA / SOL — risk score 100/100 (Lower (relative))
 - Pool: `Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr` · Base token GT score: 86
-- Reserve $489.3K · Volume (24h window) $676.4K · FDV $10.31M · Age 61.3d
-- Why this score: liquidity $489.3K (+30) · age 61.3d (+20) · 2023 unique traders, 24h window (+15) · volume $676.4K, 24h window (+10) · buy/sell flow 3695/3630 (+10) · token info, GT score 86 (+15)
+- Reserve $488.6K · Volume (24h window) $674.6K · FDV $10.29M · Age 61.4d
+- Why this score: liquidity $488.6K (+30) · age 61.4d (+20) · 2015 unique traders, 24h window (+15) · volume $674.6K, 24h window (+10) · buy/sell flow 3693/3604 (+10) · token info, GT score 86 (+15)
 
 ### QTC / USDC — risk score 98/100 (Lower (relative))
 - Pool: `EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5` · Base token GT score: 73
-- Reserve $1.12M · Volume (24h window) $1.09M · FDV $1.69M · Age 24.8d
-- Why this score: liquidity $1.12M (+30) · age 24.8d (+20) · 1199 unique traders, 24h window (+15) · volume $1.09M, 24h window (+10) · buy/sell flow 2209/2055 (+10) · token info, GT score 73 (+13)
+- Reserve $1.11M · Volume (24h window) $1.10M · FDV $1.66M · Age 24.8d
+- Why this score: liquidity $1.11M (+30) · age 24.8d (+20) · 1196 unique traders, 24h window (+15) · volume $1.10M, 24h window (+10) · buy/sell flow 2212/2072 (+10) · token info, GT score 73 (+13)
+
+### CATE / SOL — risk score 98/100 (Lower (relative))
+- Pool: `HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3` · Base token GT score: 71.1
+- Reserve $1.27M · Volume (24h window) $415.6K · FDV $18.07M · Age 133.7d
+- Why this score: liquidity $1.27M (+30) · age 133.7d (+20) · 1168 unique traders, 24h window (+15) · volume $415.6K, 24h window (+10) · buy/sell flow 1939/1644 (+10) · token info, GT score 71.1 (+13)
 
 ### mihao / SOL — risk score 96/100 (Lower (relative))
 - Pool: `Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz` · Base token GT score: 86
-- Reserve $217.2K · Volume (24h window) $519.3K · FDV $2.93M · Age 42.7d
-- Why this score: liquidity $217.2K (+26) · age 42.7d (+20) · 2723 unique traders, 24h window (+15) · volume $519.3K, 24h window (+10) · buy/sell flow 5508/4100 (+10) · token info, GT score 86 (+15)
+- Reserve $213.6K · Volume (24h window) $523.9K · FDV $2.89M · Age 42.7d
+- Why this score: liquidity $213.6K (+26) · age 42.7d (+20) · 2725 unique traders, 24h window (+15) · volume $523.9K, 24h window (+10) · buy/sell flow 5563/4104 (+10) · token info, GT score 86 (+15)
 
 ### QI / SOL — risk score 94/100 (Lower (relative))
 - Pool: `cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn` · Base token GT score: 86
-- Reserve $105.3K · Volume (24h window) $501.3K · FDV $835.0K · Age 59.2d
-- Why this score: liquidity $105.3K (+26) · age 59.2d (+20) · 2241 unique traders, 24h window (+15) · volume $501.3K, 24h window (+10) · buy/sell flow 4304/4053 (+10) · token info, GT score 86 (+13)
+- Reserve $105.6K · Volume (24h window) $501.3K · FDV $845.3K · Age 59.2d
+- Why this score: liquidity $105.6K (+26) · age 59.2d (+20) · 2239 unique traders, 24h window (+15) · volume $501.3K, 24h window (+10) · buy/sell flow 4298/4057 (+10) · token info, GT score 86 (+13)
 
 ### JOB / SOL — risk score 92/100 (Lower (relative))
 - Pool: `HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8` · Base token GT score: 49.1
-- Reserve $247.7K · Volume (24h window) $1.15M · FDV $4.72M · Age 40.6d
-- Why this score: liquidity $247.7K (+26) · age 40.6d (+20) · 941 unique traders, 24h window (+15) · volume $1.15M, 24h window (+10) · buy/sell flow 10135/9937 (+10) · token info, GT score 49.1 (+11)
-
-### AMC / USDC — risk score 89/100 (Lower (relative))
-- Pool: `HUEUxykYVEuunvraaHSfqUewMMWjJSuBfTpmKKfpKmjP` · Base token GT score: 66.8
-- Reserve $72.1K · Volume (24h window) $680.1K · FDV $378.5K · Age 61.4d
-- Why this score: liquidity $72.1K (+21) · age 61.4d (+20) · 2551 unique traders, 24h window (+15) · volume $680.1K, 24h window (+10) · buy/sell flow 8189/6094 (+10) · token info, GT score 66.8 (+13)
+- Reserve $247.1K · Volume (24h window) $1.15M · FDV $4.72M · Age 40.6d
+- Why this score: liquidity $247.1K (+26) · age 40.6d (+20) · 942 unique traders, 24h window (+15) · volume $1.15M, 24h window (+10) · buy/sell flow 10131/9904 (+10) · token info, GT score 49.1 (+11)
 
 ### FIONA / SOL — risk score 88/100 (Lower (relative))
 - Pool: `DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB` · Base token GT score: 76.2
-- Reserve $54.0K · Volume (24h window) $138.7K · FDV $231.8K · Age 17.6d
-- Why this score: liquidity $54.0K (+21) · age 17.6d (+20) · 853 unique traders, 24h window (+15) · volume $138.7K, 24h window (+10) · buy/sell flow 1773/1505 (+10) · token info, GT score 76.2 (+12)
+- Reserve $53.6K · Volume (24h window) $144.9K · FDV $219.5K · Age 17.6d
+- Why this score: liquidity $53.6K (+21) · age 17.6d (+20) · 868 unique traders, 24h window (+15) · volume $144.9K, 24h window (+10) · buy/sell flow 1826/1525 (+10) · token info, GT score 76.2 (+12)
 
 ### PQC / SOL — risk score 84/100 (Lower (relative))
 - Pool: `6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS` · Base token GT score: 62.7
-- Reserve $43.4K · Volume (24h window) $140.0K · FDV $138.3K · Age 60.3d
-- Why this score: liquidity $43.4K (+16) · age 60.3d (+20) · 809 unique traders, 24h window (+15) · volume $140.0K, 24h window (+10) · buy/sell flow 1860/1314 (+10) · token info, GT score 62.7 (+13)
+- Reserve $43.4K · Volume (24h window) $138.4K · FDV $139.7K · Age 60.3d
+- Why this score: liquidity $43.4K (+16) · age 60.3d (+20) · 801 unique traders, 24h window (+15) · volume $138.4K, 24h window (+10) · buy/sell flow 1838/1303 (+10) · token info, GT score 62.7 (+13)
 
 ### QRL / SOL — risk score 83/100 (Lower (relative))
 - Pool: `F5Y3cT58Mn7DBcoyrejuBRKmyRMH5VRKMWCiMm18aiNJ` · Base token GT score: 84.2
-- Reserve $172.0K · Volume (24h window) $16.67M · FDV $101.4K · Age 2.6h
-- Why this score: liquidity $172.0K (+26) · age 2.6h (+7) · 2024 unique traders, 24h window (+15) · volume $16.67M, 24h window (+10) · buy/sell flow 23739/11668 (+10) · token info, GT score 84.2 (+15)
+- Reserve $176.3K · Volume (24h window) $17.48M · FDV $104.1K · Age 2.8h
+- Why this score: liquidity $176.3K (+26) · age 2.8h (+7) · 2024 unique traders, 24h window (+15) · volume $17.48M, 24h window (+10) · buy/sell flow 24956/12230 (+10) · token info, GT score 84.2 (+15)
 
 ### LAURA / SOL — risk score 81/100 (Lower (relative))
 - Pool: `bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN` · Base token GT score: 39.7
-- Reserve $143.6K · Volume (24h window) $2.34M · FDV $4.14M · Age 9.3h
-- Why this score: liquidity $143.6K (+26) · age 9.3h (+12) · 9523 unique traders, 24h window (+15) · volume $2.34M, 24h window (+10) · buy/sell flow 64285/35353 (+10) · token info, GT score 39.7 (+8)
+- Reserve $145.7K · Volume (24h window) $2.34M · FDV $4.28M · Age 9.5h
+- Why this score: liquidity $145.7K (+26) · age 9.5h (+12) · 9524 unique traders, 24h window (+15) · volume $2.34M, 24h window (+10) · buy/sell flow 65136/35857 (+10) · token info, GT score 39.7 (+8)
 
 ### Blip / WBTC — risk score 81/100 (Lower (relative))
 - Pool: `2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c` · Base token GT score: 68.3
-- Reserve $64.4K · Volume (24h window) $3.06M · FDV $440.1K · Age 21.7h
-- Why this score: liquidity $64.4K (+21) · age 21.7h (+12) · 9977 unique traders, 24h window (+15) · volume $3.06M, 24h window (+10) · buy/sell flow 37118/25697 (+10) · token info, GT score 68.3 (+13)
+- Reserve $67.9K · Volume (24h window) $3.07M · FDV $487.4K · Age 21.8h
+- Why this score: liquidity $67.9K (+21) · age 21.8h (+12) · 9993 unique traders, 24h window (+15) · volume $3.07M, 24h window (+10) · buy/sell flow 37171/25755 (+10) · token info, GT score 68.3 (+13)
 
 ### JIMMY / SOL — risk score 79/100 (Lower (relative))
 - Pool: `FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ` · Base token GT score: 66.3
-- Reserve $34.9K · Volume (24h window) $96.8K · FDV $130.2K · Age 13.5d
-- Why this score: liquidity $34.9K (+16) · age 13.5d (+20) · 701 unique traders, 24h window (+15) · volume $96.8K, 24h window (+8) · buy/sell flow 1510/1206 (+10) · token info, GT score 66.3 (+10)
+- Reserve $35.3K · Volume (24h window) $96.8K · FDV $133.1K · Age 13.5d
+- Why this score: liquidity $35.3K (+16) · age 13.5d (+20) · 703 unique traders, 24h window (+15) · volume $96.8K, 24h window (+8) · buy/sell flow 1511/1204 (+10) · token info, GT score 66.3 (+10)
 
 ### duh / SOL — risk score 79/100 (Lower (relative))
 - Pool: `3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6` · Base token GT score: 30.6
-- Reserve $36.8K · Volume (24h window) $277.3K · FDV $189.1K · Age 26.7d
-- Why this score: liquidity $36.8K (+16) · age 26.7d (+20) · 1481 unique traders, 24h window (+15) · volume $277.3K, 24h window (+10) · buy/sell flow 4131/3151 (+10) · token info, GT score 30.6 (+8)
+- Reserve $36.8K · Volume (24h window) $278.7K · FDV $189.2K · Age 26.7d
+- Why this score: liquidity $36.8K (+16) · age 26.7d (+20) · 1482 unique traders, 24h window (+15) · volume $278.7K, 24h window (+10) · buy/sell flow 4139/3175 (+10) · token info, GT score 30.6 (+8)
 
 ### PumpFrog / SOL — risk score 76/100 (Lower (relative))
 - Pool: `4jMyuPXzdcK9y2h3RZVNYLvyqvE1RighzCsbwQYVt6NR` · Base token GT score: 35.7
-- Reserve $97.4K · Volume (24h window) $1.37M · FDV $2.00M · Age 7.9h
-- Why this score: liquidity $97.4K (+21) · age 7.9h (+12) · 6552 unique traders, 24h window (+15) · volume $1.37M, 24h window (+10) · buy/sell flow 91334/78649 (+10) · token info, GT score 35.7 (+8)
+- Reserve $94.9K · Volume (24h window) $1.38M · FDV $1.86M · Age 8.0h
+- Why this score: liquidity $94.9K (+21) · age 8.0h (+12) · 6572 unique traders, 24h window (+15) · volume $1.38M, 24h window (+10) · buy/sell flow 93317/79702 (+10) · token info, GT score 35.7 (+8)
 
-### SATINU / SOL — risk score 71/100 (Lower (relative))
-- Pool: `EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k` · Base token GT score: 35.7
-- Reserve $52.0K · Volume (24h window) $1.41M · FDV $555.5K · Age 5.3h
-- Why this score: liquidity $52.0K (+21) · age 5.3h (+7) · 6162 unique traders, 24h window (+15) · volume $1.41M, 24h window (+10) · buy/sell flow 62547/29504 (+10) · token info, GT score 35.7 (+8)
-
-### MEME / SOL — risk score 63/100 (Elevated)
-- Pool: `jHANpdyXRVPzZ8VX7PYWJk2ACNBhYerPhSv2SuqWfe2` · Base token GT score: n/a
-- Reserve $56.8K · Volume (24h window) $1.33M · FDV $661.1K · Age 5.6h
-- Why this score: liquidity $56.8K (+21) · age 5.6h (+7) · 10725 unique traders, 24h window (+15) · volume $1.33M, 24h window (+10) · buy/sell flow 117998/48999 (+10) · token info unavailable (0)
+### MEME / SOL — risk score 71/100 (Lower (relative))
+- Pool: `jHANpdyXRVPzZ8VX7PYWJk2ACNBhYerPhSv2SuqWfe2` · Base token GT score: 37
+- Reserve $57.5K · Volume (24h window) $1.33M · FDV $675.4K · Age 5.7h
+- Why this score: liquidity $57.5K (+21) · age 5.7h (+7) · 10728 unique traders, 24h window (+15) · volume $1.33M, 24h window (+10) · buy/sell flow 119236/50045 (+10) · token info, GT score 37 (+8)
 
 ### BITCOINER / WBTC — risk score 63/100 (Elevated)
 - Pool: `GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn` · Base token GT score: n/a
-- Reserve $42.8K · Volume (24h window) $3.68M · FDV $215.0K · Age 9.0h
-- Why this score: liquidity $42.8K (+16) · age 9.0h (+12) · 9966 unique traders, 24h window (+15) · volume $3.68M, 24h window (+10) · buy/sell flow 45862/32264 (+10) · token info unavailable (0)
+- Reserve $42.4K · Volume (24h window) $3.68M · FDV $215.5K · Age 9.2h
+- Why this score: liquidity $42.4K (+16) · age 9.2h (+12) · 9978 unique traders, 24h window (+15) · volume $3.68M, 24h window (+10) · buy/sell flow 45905/32292 (+10) · token info unavailable (0)
 
 ### QBTC / SOL — risk score 63/100 (Elevated)
 - Pool: `8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa` · Base token GT score: n/a
-- Reserve $27.0K · Volume (24h window) $324.0K · FDV $168.5K · Age 17.3h
-- Why this score: liquidity $27.0K (+16) · age 17.3h (+12) · 2236 unique traders, 24h window (+15) · volume $324.0K, 24h window (+10) · buy/sell flow 5411/2566 (+10) · token info unavailable (0)
+- Reserve $27.2K · Volume (24h window) $325.9K · FDV $168.4K · Age 17.4h
+- Why this score: liquidity $27.2K (+16) · age 17.4h (+12) · 2251 unique traders, 24h window (+15) · volume $325.9K, 24h window (+10) · buy/sell flow 5436/2578 (+10) · token info unavailable (0)
 
 ### BRUH / SOL — risk score 61/100 (Elevated)
 - Pool: `EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv` · Base token GT score: n/a
-- Reserve $25.9K · Volume (24h window) $461.3K · FDV $106.3K · Age 30.2d
-- Why this score: liquidity $25.9K (+16) · age 30.2d (+20) · 20190 unique traders, 24h window (+15) · volume $461.3K, 24h window (+10) · buy/sell flow 2358/20515 (+0) · token info unavailable (0)
+- Reserve $25.9K · Volume (24h window) $458.4K · FDV $105.7K · Age 30.2d
+- Why this score: liquidity $25.9K (+16) · age 30.2d (+20) · 20253 unique traders, 24h window (+15) · volume $458.4K, 24h window (+10) · buy/sell flow 2352/20573 (+0) · token info unavailable (0)
+
+### SATINU / SOL — risk score 58/100 (Elevated)
+- Pool: `EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k` · Base token GT score: n/a
+- Reserve $49.8K · Volume (24h window) $1.42M · FDV $517.0K · Age 5.4h
+- Why this score: liquidity $49.8K (+16) · age 5.4h (+7) · 6172 unique traders, 24h window (+15) · volume $1.42M, 24h window (+10) · buy/sell flow 62998/29965 (+10) · token info unavailable (0)
 
 ### Next / PUMP — risk score 53/100 (Elevated)
 - Pool: `Wq64H4VQGoo2bpcbGsuWUbMKNqkjjioBUr99PqRjNDj` · Base token GT score: n/a
-- Reserve $12.0K · Volume (24h window) $687.5K · FDV $24.6K · Age 4.9h
-- Why this score: liquidity $12.0K (+11) · age 4.9h (+7) · 3078 unique traders, 24h window (+15) · volume $687.5K, 24h window (+10) · buy/sell flow 11206/8379 (+10) · token info unavailable (0)
+- Reserve $11.9K · Volume (24h window) $688.0K · FDV $24.7K · Age 5.0h
+- Why this score: liquidity $11.9K (+11) · age 5.0h (+7) · 3084 unique traders, 24h window (+15) · volume $688.0K, 24h window (+10) · buy/sell flow 11219/8391 (+10) · token info unavailable (0)
 
-### Eichess / SOL — risk score 45/100 (Elevated)
-- Pool: `8FDUNVyVRgqs6JWf38B23DtjjtvzvV2vqv8MZ6wdnMCC` · Base token GT score: n/a
-- Reserve $88.0K · Volume (24h window) $8.1K · FDV $48.6K · Age 3m
-- Why this score: liquidity $88.0K (+21) · age 3m (+0) · 96 unique traders, 24h window (+12) · volume $8.1K, 24h window (+6) · buy/sell flow 96/18 (+6) · token info unavailable (0)
+### STC / SOL — risk score 48/100 (Elevated)
+- Pool: `FuwZEAayzgV3uX2DxkNovCSgt64YhQig6oso4gxLSYxk` · Base token GT score: n/a
+- Reserve $84.8K · Volume (24h window) $36.1K · FDV $45.6K · Age 1m
+- Why this score: liquidity $84.8K (+21) · age 1m (+0) · 37 unique traders, 24h window (+9) · volume $36.1K, 24h window (+8) · buy/sell flow 72/43 (+10) · token info unavailable (0)
 
-### STC / SOL — risk score 44/100 (High)
-- Pool: `8x27BfeHydrxzugFnaEVZpviMpc2roTtMK7tunX9G5SY` · Base token GT score: n/a
-- Reserve $14.7K · Volume (24h window) $27.3K · FDV $46.3K · Age 3m
-- Why this score: liquidity $14.7K (+11) · age 3m (+0) · 160 unique traders, 24h window (+15) · volume $27.3K, 24h window (+8) · buy/sell flow 268/268 (+10) · token info unavailable (0)
+### SHT / SOL — risk score 31/100 (High)
+- Pool: `CzFBtLnSfEYanKLg7ZD5Vf96Pz5br1CChtT2w4dQbEHa` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $5.2K · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 66 unique traders, 24h window (+12) · volume $5.2K, 24h window (+6) · buy/sell flow 79/79 (+10) · token info unavailable (0)
 
-### 龙井 / SOL — risk score 27/100 (Extreme)
-- Pool: `GXJPcg9cnLQqi3jj6NCWJjb5SX9Rg1sgQVyUZFrHQRc7` · Base token GT score: n/a
-- Reserve $11.3K · Volume (24h window) $2.2K · FDV $46.3K · Age 3m
-- Why this score: liquidity $11.3K (+11) · age 3m (+0) · 15 unique traders, 24h window (+6) · volume $2.2K, 24h window (+4) · buy/sell flow 13/4 (+6) · token info unavailable (0)
+### SHT / SOL — risk score 23/100 (Extreme)
+- Pool: `7f7rJqEcGjPsHk3GjtFJoVZyjr9tXmkSvxPuVLzQELnG` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $2.0K · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 15 unique traders, 24h window (+6) · volume $2.0K, 24h window (+4) · buy/sell flow 16/15 (+10) · token info unavailable (0)
 
-### STC / WBTC — risk score 23/100 (Extreme)
-- Pool: `FzubR4eGMxVFSDrNQ53k46LghX1XWCh4cB81UDqzMBhe` · Base token GT score: n/a
-- Reserve $2.8K · Volume (24h window) $1.3K · FDV $3.0K · Age 3m
-- Why this score: liquidity $2.8K (+3) · age 3m (+0) · 12 unique traders, 24h window (+6) · volume $1.3K, 24h window (+4) · buy/sell flow 14/7 (+10) · token info unavailable (0)
+### READ / ZEC — risk score 23/100 (Extreme)
+- Pool: `AcxcUtYPTf8nrBJBeHJZAxHeXnjMe3UKEQCjyc32T1Qm` · Base token GT score: n/a
+- Reserve $2.8K · Volume (24h window) $2.2K · FDV $3.7K · Age 2m
+- Why this score: liquidity $2.8K (+3) · age 2m (+0) · 10 unique traders, 24h window (+6) · volume $2.2K, 24h window (+4) · buy/sell flow 13/5 (+10) · token info unavailable (0)
 
-### $SLOP / SOL — risk score 22/100 (Extreme)
-- Pool: `CKTSRcgvCfF5NnUQmbX7jrJ5BroGT5tUEtckFmP63eN4` · Base token GT score: n/a
-- Reserve $20.2K · Volume (24h window) $642 · FDV $21.0K · Age 2m
-- Why this score: liquidity $20.2K (+11) · age 2m (+0) · 9 unique traders, 24h window (+3) · volume $642, 24h window (+2) · buy/sell flow 9/2 (+6) · token info unavailable (0)
+### READ / ZEC — risk score 23/100 (Extreme)
+- Pool: `G6DZUE6dCx3oKK912L5Z528srGCMt4tsAVGjWV5Z1xX6` · Base token GT score: n/a
+- Reserve $2.9K · Volume (24h window) $1.3K · FDV $3.7K · Age 3m
+- Why this score: liquidity $2.9K (+3) · age 3m (+0) · 12 unique traders, 24h window (+6) · volume $1.3K, 24h window (+4) · buy/sell flow 12/9 (+10) · token info unavailable (0)
 
-### MrBeast / SOL — risk score 19/100 (Extreme)
-- Pool: `6HxBML8WYxar4WVBX7441FngM9WhrdVENnXzX6CjAZsM` · Base token GT score: n/a
-- Reserve $1.4K · Volume (24h window) $1.3K · FDV $1.8K · Age 3m
-- Why this score: liquidity $1.4K (+3) · age 3m (+0) · 13 unique traders, 24h window (+6) · volume $1.3K, 24h window (+4) · buy/sell flow 13/4 (+6) · token info unavailable (0)
+### TIPR / SOL — risk score 21/100 (Extreme)
+- Pool: `7QW4VZk6v7dENENkdTG58HYzvb7x8orENgAC9hbGKKgY` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $970 · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 18 unique traders, 24h window (+6) · volume $970, 24h window (+2) · buy/sell flow 17/16 (+10) · token info unavailable (0)
 
-### MSTR / WBTC — risk score 19/100 (Extreme)
-- Pool: `DU5mbfroT92UBezuoFsmebdu4xRSFiVy2uGo8e1C6h74` · Base token GT score: n/a
-- Reserve $2.3K · Volume (24h window) $3.1K · FDV $3.0K · Age 4m
-- Why this score: liquidity $2.3K (+3) · age 4m (+0) · 22 unique traders, 24h window (+6) · volume $3.1K, 24h window (+4) · buy/sell flow 20/26 (+6) · token info unavailable (0)
+### CASTILLO / SOL — risk score 19/100 (Extreme)
+- Pool: `8sidtd8oB9bzCDk3TL9dXaCimyVhh3NrAMNG57d2JLBW` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $1.6K · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 14 unique traders, 24h window (+6) · volume $1.6K, 24h window (+4) · buy/sell flow 14/19 (+6) · token info unavailable (0)
 
-### song / SOL — risk score 18/100 (Extreme)
-- Pool: `4DPwiSiuV4x87PceaKXa6u5rQY29LgKNyfLvsVtUoreC` · Base token GT score: n/a
-- Reserve $2.2K · Volume (24h window) $125 · FDV $5.5K · Age 4m
-- Why this score: liquidity $2.2K (+3) · age 4m (+0) · 6 unique traders, 24h window (+3) · volume $125, 24h window (+2) · buy/sell flow 8/5 (+10) · token info unavailable (0)
+### bucket / SOL — risk score 19/100 (Extreme)
+- Pool: `Bmgi9DthpUWujcLn4RSK38UuwwerPXkyBDKz261GDYsC` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $1.6K · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 11 unique traders, 24h window (+6) · volume $1.6K, 24h window (+4) · buy/sell flow 12/17 (+6) · token info unavailable (0)
 
-### Samsung / SOL — risk score 17/100 (Extreme)
-- Pool: `DTLvpLwKHwCWvopD4SowcB3AJdwrMu7ScRuxyFmfX5GN` · Base token GT score: n/a
-- Reserve $1.4K · Volume (24h window) $301 · FDV $1.8K · Age 2m
-- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 10 unique traders, 24h window (+6) · volume $301, 24h window (+2) · buy/sell flow 11/2 (+6) · token info unavailable (0)
+### OTTER / SOL — risk score 18/100 (Extreme)
+- Pool: `6epnakQhRXvxDfgWKFKQ7gdjNgwE6BhafA8v51qX3Uyx` · Base token GT score: n/a
+- Reserve $1.5K · Volume (24h window) $108 · FDV $3.6K · Age 1m
+- Why this score: liquidity $1.5K (+3) · age 1m (+0) · 6 unique traders, 24h window (+3) · volume $108, 24h window (+2) · buy/sell flow 8/4 (+10) · token info unavailable (0)
 
-### ULTRA / SOL — risk score 16/100 (Extreme)
-- Pool: `5ZnW6GiBWVqXxEa6pEEJHxQTj4yJ2rk539L7kzwb9yEE` · Base token GT score: n/a
-- Reserve $2.3K · Volume (24h window) $107 · FDV $6.0K · Age 3m
-- Why this score: liquidity $2.3K (+3) · age 3m (+0) · 3 unique traders, 24h window (+1) · volume $107, 24h window (+2) · buy/sell flow 5/3 (+10) · token info unavailable (0)
+### MrBeast / SOL — risk score 17/100 (Extreme)
+- Pool: `DuR4UdjDQWK8tHzv2TR2fT55VEuU4u9Uo3mm9XVv1AXR` · Base token GT score: n/a
+- Reserve $2.3K · Volume (24h window) $641 · FDV $3.1K · Age 2m
+- Why this score: liquidity $2.3K (+3) · age 2m (+0) · 11 unique traders, 24h window (+6) · volume $641, 24h window (+2) · buy/sell flow 11/2 (+6) · token info unavailable (0)
 
-### DOGE PAID / SOL — risk score 15/100 (Extreme)
-- Pool: `497f6N13YDYHzS9RcJD7dhBNSV2Cf5ZM7MVbEP2m8i3V` · Base token GT score: n/a
-- Reserve $2.4K · Volume (24h window) $86 · FDV $6.1K · Age 3m
-- Why this score: liquidity $2.4K (+3) · age 3m (+0) · 4 unique traders, 24h window (+1) · volume $86, 24h window (+1) · buy/sell flow 5/2 (+10) · token info unavailable (0)
+### $GOAT / SOL — risk score 17/100 (Extreme)
+- Pool: `2F2ait2ydeydajP5fHbe8np6BojGXgetdCSAmiGwdMdD` · Base token GT score: n/a
+- Reserve $3.1K · Volume (24h window) $37 · FDV $7.9K · Age 2m
+- Why this score: liquidity $3.1K (+3) · age 2m (+0) · 7 unique traders, 24h window (+3) · volume $37, 24h window (+1) · buy/sell flow 8/5 (+10) · token info unavailable (0)
 
-### Samsung / SOL — risk score 11/100 (Extreme)
-- Pool: `9uEFZMhoQRQt8tMo8gKNJujgtfjV9K3L5oDoFuennq57` · Base token GT score: n/a
-- Reserve $1.4K · Volume (24h window) $288 · FDV $1.8K · Age 3m
-- Why this score: liquidity $1.4K (+3) · age 3m (+0) · 9 unique traders, 24h window (+3) · volume $288, 24h window (+2) · buy/sell flow 9/1 (+3) · token info unavailable (0)
+### CANARYBTC / SOL — risk score 17/100 (Extreme)
+- Pool: `3b44JQfEQuHA6eyayP5wikv3SGbKeUcrv3zpVrDMa2B1` · Base token GT score: n/a
+- Reserve $1.8K · Volume (24h window) $836 · FDV $1.7K · Age 2m
+- Why this score: liquidity $1.8K (+3) · age 2m (+0) · 12 unique traders, 24h window (+6) · volume $836, 24h window (+2) · buy/sell flow 12/15 (+6) · token info unavailable (0)
 
-### SVAI / SOL — risk score 9/100 (Extreme)
-- Pool: `7TWT51VY2XTNJ3EgyrVZfDJyu2nmdyMZK1v9HhUQ5Pdh` · Base token GT score: n/a
-- Reserve $1.6K · Volume (24h window) $800 · FDV $1.8K · Age 3m
-- Why this score: liquidity $1.6K (+3) · age 3m (+0) · 2 unique traders, 24h window (+1) · volume $800, 24h window (+2) · buy/sell flow 2/8 (+3) · token info unavailable (0)
+### PARAMETERS / SOL — risk score 16/100 (Extreme)
+- Pool: `3f7BPRjPTgzSu4Bh4iAZEFLsQuux4jo2dZh7uHxjZAYN` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $248 · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 3 unique traders, 24h window (+1) · volume $248, 24h window (+2) · buy/sell flow 2/2 (+10) · token info unavailable (0)
 
-### MSTR / MSTRx — risk score 9/100 (Extreme)
-- Pool: `GbPQEF2maa5RXGa4PVJweZCRbzKQHrpJ6g2V2N6mQ6ae` · Base token GT score: n/a
-- Reserve $2.6K · Volume (24h window) $648 · FDV $2.9K · Age 3m
-- Why this score: liquidity $2.6K (+3) · age 3m (+0) · 2 unique traders, 24h window (+1) · volume $648, 24h window (+2) · buy/sell flow 2/4 (+3) · token info unavailable (0)
+### SHT / STRK — risk score 16/100 (Extreme)
+- Pool: `8XpNwz5ktW1JsBo4neNovDK7k6JpW9ZmxkJ4qh8fy74u` · Base token GT score: n/a
+- Reserve $4.3K · Volume (24h window) $816 · FDV $5.5K · Age 2m
+- Why this score: liquidity $4.3K (+3) · age 2m (+0) · 4 unique traders, 24h window (+1) · volume $816, 24h window (+2) · buy/sell flow 6/3 (+10) · token info unavailable (0)
 
-### Samsung / SOL — risk score 8/100 (Extreme)
-- Pool: `EMbhXpRWdgLc3JvKhcws6ikfy6QfLTzWUtj1w2VSVJQN` · Base token GT score: n/a
-- Reserve $1.4K · Volume (24h window) $289 · FDV $1.8K · Age 3m
-- Why this score: liquidity $1.4K (+3) · age 3m (+0) · 9 unique traders, 24h window (+3) · volume $289, 24h window (+2) · buy/sell flow 10/1 (+0) · token info unavailable (0)
+### Truño / SOL — risk score 15/100 (Extreme)
+- Pool: `J3J9nyZzrKNuqjarR7pHwexY5wXBP3JRk8CvT8CHzxdG` · Base token GT score: n/a
+- Reserve $1.5K · Volume (24h window) $18 · FDV $4.8K · Age 1m
+- Why this score: liquidity $1.5K (+3) · age 1m (+0) · 3 unique traders, 24h window (+1) · volume $18, 24h window (+1) · buy/sell flow 4/2 (+10) · token info unavailable (0)
 
-### Samsung / SOL — risk score 8/100 (Extreme)
-- Pool: `CH5Wu6rz13yKedZAUKAdgB6dcNLn5AExHcVHDr6YiukP` · Base token GT score: n/a
-- Reserve $1.4K · Volume (24h window) $289 · FDV $1.8K · Age 3m
-- Why this score: liquidity $1.4K (+3) · age 3m (+0) · 9 unique traders, 24h window (+3) · volume $289, 24h window (+2) · buy/sell flow 10/1 (+0) · token info unavailable (0)
+### PIKA / SOL — risk score 15/100 (Extreme)
+- Pool: `G9cgTNdhQvZJysfJoagtcvt6ThnbYrs4EoDmnzQzv98o` · Base token GT score: n/a
+- Reserve $1.1K · Volume (24h window) $69 · FDV $2.0K · Age 1m
+- Why this score: liquidity $1.1K (+3) · age 1m (+0) · 4 unique traders, 24h window (+1) · volume $69, 24h window (+1) · buy/sell flow 15/13 (+10) · token info unavailable (0)
 
-### MSTR / MSTRx — risk score 6/100 (Extreme)
-- Pool: `BEHxqich11ivJxYKbXPv1u4xKkHLM41PJ2MvcXa9jVVP` · Base token GT score: n/a
-- Reserve $2.4K · Volume (24h window) $193 · FDV $3.2K · Age 2m
-- Why this score: liquidity $2.4K (+3) · age 2m (+0) · 2 unique traders, 24h window (+1) · volume $193, 24h window (+2) · buy/sell flow 2/0 (+0) · token info unavailable (0)
+### GTA6 / SOL — risk score 15/100 (Extreme)
+- Pool: `Gyyxf5rmwyXSTZ8449vEFJFSMKeWzcypYjhnkkotHZ5M` · Base token GT score: n/a
+- Reserve $1.7K · Volume (24h window) $68 · FDV $4.2K · Age 2m
+- Why this score: liquidity $1.7K (+3) · age 2m (+0) · 3 unique traders, 24h window (+1) · volume $68, 24h window (+1) · buy/sell flow 8/8 (+10) · token info unavailable (0)
+
+### Sus / SOL — risk score 12/100 (Extreme)
+- Pool: `6eod6S8BL8fm7oJ9CRbaJn6tWCD9XBk8ESBEctn9iVQ4` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $459 · FDV $1.8K · Age 3m
+- Why this score: liquidity $1.4K (+3) · age 3m (+0) · 3 unique traders, 24h window (+1) · volume $459, 24h window (+2) · buy/sell flow 3/4 (+6) · token info unavailable (0)
+
+### OKKO / USDT — risk score 10/100 (Extreme)
+- Pool: `2iojWJPzEmEhtBSuqFogReL1YApP1HPxs8x2X7eweYUe` · Base token GT score: n/a
+- Reserve $6.1K · Volume (24h window) $882 · FDV $99.14M · Age 1m
+- Why this score: liquidity $6.1K (+7) · age 1m (+0) · 1 unique traders, 24h window (+1) · volume $882, 24h window (+2) · buy/sell flow 1/0 (+0) · token info unavailable (0)
+
+### Sus / SOL — risk score 9/100 (Extreme)
+- Pool: `Dk7ru3mvRtBqBSp5ZMUW8sQWiRVsRZY6PY8WNDHc73BV` · Base token GT score: n/a
+- Reserve $1.4K · Volume (24h window) $397 · FDV $1.8K · Age 2m
+- Why this score: liquidity $1.4K (+3) · age 2m (+0) · 2 unique traders, 24h window (+1) · volume $397, 24h window (+2) · buy/sell flow 2/5 (+3) · token info unavailable (0)
+
+### thanos / SOL — risk score 6/100 (Extreme)
+- Pool: `D4Xx4eR4PPAzxCkopMwMN5UD1UQikoXDtnKgcu9ZYkVg` · Base token GT score: n/a
+- Reserve $2.8K · Volume (24h window) $314 · FDV $4.6K · Age 1m
+- Why this score: liquidity $2.8K (+3) · age 1m (+0) · 2 unique traders, 24h window (+1) · volume $314, 24h window (+2) · buy/sell flow 2/0 (+0) · token info unavailable (0)
+
+### SWOLF / WBTC — risk score 5/100 (Extreme)
+- Pool: `GXHubMyrBEyr8dar7jHc6fXCYjN2UtHy6Uczm4Gd7CVv` · Base token GT score: n/a
+- Reserve $2.2K · Volume (24h window) $62 · FDV $2.8K · Age 1m
+- Why this score: liquidity $2.2K (+3) · age 1m (+0) · 1 unique traders, 24h window (+1) · volume $62, 24h window (+1) · buy/sell flow 1/0 (+0) · token info unavailable (0)
 
 ## Dropped as traps
 
-- **GIGACAT / SOL** (`HFAVWaor8qjNRZT9rcPjqao5p4u9AkTtbn5GWnWQ2QPi`) — liquidity $314 is under the $1,000 floor
-- **GIGACAT / SOL** (`9Uf1S7DTnfK6u7Pt5nKX2Ytg4hSGe9ePuFUKeXT6CS1W`) — liquidity $81 is under the $1,000 floor
-- **TREND / SOL** (`DpEGJpBicEoTNNTp3LQTRw3tqCnyEokLnqL2qsGjah16`) — liquidity $4.58 is under the $1,000 floor
-- **STC / SOL** (`69mpNahuvyJizseddeTYWfg1VUDZNcJhkcJyRTut3W5J`) — liquidity $0.22 is under the $1,000 floor
-- **$SLOP / SOL** (`9mp3NRfRLDeHsjKGipdEvcfZX1CghBZft7BW6SwgdnJ8`) — liquidity $1.44 is under the $1,000 floor
-- **$SLJK / SOL** (`Hecm5QxPXT7xRooXN4ygsWjce1A2dsteKctTm8JKHxic`) — no meaningful trading activity in the data returned
-- **FERSPE / SOL** (`4FDcNmMyGEQ6Nw9E8NjXCDsnmb6x8sNb7atgvm58uEki`) — no meaningful trading activity in the data returned
-- **FHC / SOL** (`2mPmyv3qmtFsdsd8LHvzzBHdYm5mmQtz6rVYZ87ioiWs`) — liquidity $537 is under the $1,000 floor
-- **king / SOL** (`5rwvz7DGCLVUKoZjcRarT7djqKwsmMHwpoKHAT1St3mw`) — liquidity $188 is under the $1,000 floor
-- **GM / SOL** (`7XTExMt1MEePZADYBXifWgwFxfPfRK4c7UpYsh3eQv5r`) — liquidity $43 is under the $1,000 floor
-- **FOG / SOL** (`BCD9tSnfjKJPMBwpieui3oqRvWq9Duu5XDYkfsBnzVX2`) — no meaningful trading activity in the data returned
-- **ELIZABETH / SOL** (`HsgsVR3mCyqmeJAERYu8Ckp7RnG9RkPbWBK9uhZSykwn`) — liquidity $871 is under the $1,000 floor
-- **龙井 / SOL** (`E48Tm55dXorkEcnw6fF13pFQW5GxZmT2Ed7m2vjMN92F`) — liquidity $0.87 is under the $1,000 floor
-- **MrBeast / SOL** (`6tXEZt8jodjRPkKGW1vSzLMU9BwqF3Hpk441Tv3nHpMa`) — no meaningful trading activity in the data returned
-- **SAVPIR / SOL** (`FFodssY3zyNGEMPfshHHgTxe87T3kEFV6Xsn1KBHknbN`) — no meaningful trading activity in the data returned
-- **MasChad / SOL** (`BEDopzc47nWak6ykqSKN8RGQr8eG8o1Zu2EqEbUtBoRi`) — no meaningful trading activity in the data returned
-- **BTC / SOL** (`Di8ZZN6yj3sWmWNfdruQ1uMzz1zJNez9X7HZNgSoqzk1`) — no meaningful trading activity in the data returned
-- **STC / SOL** (`FPXGbmQKBKADY9KrNtiiQFuabRR1bFdukR3H9T81oP2j`) — no meaningful trading activity in the data returned
-- **STC / SOL** (`DSMfdRtsHaWWKF7Jx7a7cxC8VcrpGUqPEwjijv71ziXn`) — no meaningful trading activity in the data returned
-- **MSKGAMES / NEURALINK** (`HA1foLLRtCT2s6SLiJRFCg2jhXBGqsC2YQDDgxU2F3XK`) — no meaningful trading activity in the data returned
-- **STC / SOL** (`Eewg2cxuZD4wsSeCjoL7bZxCJru4reg43qHXEXuS8FVC`) — no meaningful trading activity in the data returned
-- **龙井 / SOL** (`CxAFWCLFMv3J68ZBTdxDbr1yWUe8covVgJBEhApRZkwB`) — liquidity $0.00 is under the $1,000 floor; no meaningful trading activity in the data returned
-- **STC / SOL** (`6sTLc9RBHco88E5ZBkUrZ2ziPY7JfHnSWh6Y43L4QzPA`) — liquidity $0.00 is under the $1,000 floor; no meaningful trading activity in the data returned
+- **TREND / SOL** (`8BNziXWz1CLNoEduiJUQirtxiRqMkG37xZM9BxXcs1RD`) — liquidity $56 is under the $1,000 floor
+- **RICK / SOL** (`3UHQ9iRZXhxBJEuwW8piHxCbNpup76LKmbBYqAL67p8k`) — liquidity $56 is under the $1,000 floor
+- **thanos / SOL** (`CiZ4Y3xLiJ5gKtrGzd56dYsTXaKHhFTz8Rhi66rUwF8S`) — liquidity $179 is under the $1,000 floor
+- **GTA6 / SOL** (`9ZssXxKrccdt4WC6dfeuUCPyaN7FSoeuUmbAi88ncPCN`) — liquidity $286 is under the $1,000 floor
+- **DOGE PAID / SOL** (`D1Euwfwy2cww8qdvrJp7XrgheJLhbPKkBSuLxXKcwJAk`) — liquidity $91 is under the $1,000 floor
+- **NEX Ai / SOL** (`BZtkPDEb9e5oFBAhDaUaizeMgM9q5Fe5vhwiYweLcPEe`) — no meaningful trading activity in the data returned
+- **RICK / SOL** (`4htvDN3PgWGmfHmd1KHyTvXKaF3XZqNnVq7FVMTi7Vn8`) — liquidity $819 is under the $1,000 floor
+- **SolAURA / SOL** (`EKT1McP9DJf28ibWYVW6wkCvU5nNbypYjLoHuc8Z942n`) — liquidity $854 is under the $1,000 floor; no meaningful trading activity in the data returned
+- **Lone / SOL** (`C2fDv79LzKKgKG2jt5xbv3bR9WpadmrToNuMb5u4VDvX`) — liquidity $248 is under the $1,000 floor
+- **PIKA / SOL** (`2KydNr3biexusYWm6fAYb74XUqsMFekytNtPRvcrt5eP`) — liquidity $984 is under the $1,000 floor; no meaningful trading activity in the data returned
+- **RICK / SOL** (`DNx35CNYu7x6khG2xgk3hGUBR2s4WvVz2C4SMdgM7BW7`) — liquidity $534 is under the $1,000 floor
+- **SXSN / SOL** (`BRCc4p7bF6VySiNrhffBmUpd2snrcKsakypUYRjdEW8W`) — no meaningful trading activity in the data returned
+- **wApe / SOL** (`8DRExecZymedA75hKE8MdqrciVU9VvCE8k8tKnFocsQK`) — no meaningful trading activity in the data returned
+- **NGRLA / SOL** (`EfngqdEs66EREH7wKPsXysaxbTQcvUVnNKgpSijEfqTa`) — no meaningful trading activity in the data returned
+- **BR / STC** (`5X3P1uEyrDi6ygVfLRAq3K1zLwFChtv6WTRQNZvj5vjt`) — no meaningful trading activity in the data returned
+- **TIPR / SOL** (`Hzg3XjpNbrn3TFrjqeb8bhGcbvFUXd7fsJnAs94Tvhcp`) — no meaningful trading activity in the data returned
+- **GFANG / BC** (`FmrzFU8tr5rSPrhwQTW7ujXo7M2J5v6wvDg6RiBMdQMp`) — no meaningful trading activity in the data returned
+- **STC / SOL** (`HydknKp3swZaYsVsdWMdjGAR2HrgdPiose4SMfbcTeig`) — no meaningful trading activity in the data returned
 
 ## Method & sources
 
