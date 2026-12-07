@@ -1,0 +1,2231 @@
+{
+  "captured_at": "2026-12-07T10:06:23.016Z",
+  "pool_source": "Coingecko Onchain Megafilter (Analyst plan) + GeckoTerminal networks/solana/new_pools",
+  "pools": [
+    {
+      "name": "CLAUDIA / SOL",
+      "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "price_usd": 0.0108932419,
+      "reserve_usd": 489280.7778,
+      "volume_24h_usd": 676406.424703845,
+      "fdv_usd": 10307310.7889378,
+      "pool_created_at": "2026-10-07T01:44:30Z",
+      "txns_24h": {
+        "buys": 3695,
+        "sells": 3630,
+        "unique_traders": 2023
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 100,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 30,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 15
+        },
+        "age_hours": 1472.3647266666667,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Claudia",
+        "symbol": "CLAUDIA",
+        "gt_score": 85.97402597402598,
+        "websites": [
+          "https://claudia.gallery"
+        ],
+        "twitter_handle": "SolClaudia_"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "QTC / USDC",
+      "address": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
+      "base_token_address": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+      "price_usd": 34.711099426,
+      "reserve_usd": 1123106.4392,
+      "volume_24h_usd": 1090306.97463723,
+      "fdv_usd": 1685734.93998899,
+      "pool_created_at": "2026-11-12T15:26:12Z",
+      "txns_24h": {
+        "buys": 2209,
+        "sells": 2055,
+        "unique_traders": 1199
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 98,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 30,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 13
+        },
+        "age_hours": 594.6697266666666,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Quantus",
+        "symbol": "QTC",
+        "gt_score": 72.98701298701299,
+        "websites": [
+          "https://www.quantus.com"
+        ],
+        "twitter_handle": "QuantusNetwork"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "mihao / SOL",
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "base_token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "price_usd": 0.003113633302,
+      "reserve_usd": 217173.8836,
+      "volume_24h_usd": 519291.698149197,
+      "fdv_usd": 2929286.47441917,
+      "pool_created_at": "2026-10-25T16:43:15Z",
+      "txns_24h": {
+        "buys": 5508,
+        "sells": 4100,
+        "unique_traders": 2723
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 96,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 26,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 15
+        },
+        "age_hours": 1025.38556,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "ni hao cat",
+        "symbol": "mihao",
+        "gt_score": 85.97402597402598,
+        "websites": [
+          "https://mihao.fun"
+        ],
+        "twitter_handle": "iamnihaocat"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "QI / SOL",
+      "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "base_token_address": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "price_usd": 0.0008765154248,
+      "reserve_usd": 105346.317,
+      "volume_24h_usd": 501344.037591941,
+      "fdv_usd": 834973.597878063,
+      "pool_created_at": "2026-10-09T04:48:07Z",
+      "txns_24h": {
+        "buys": 4304,
+        "sells": 4053,
+        "unique_traders": 2241
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 94,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 26,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 13
+        },
+        "age_hours": 1421.3044488888888,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Quantum Inu",
+        "symbol": "QI",
+        "gt_score": 85.97402597402598,
+        "websites": [
+          "https://pump.fun/coin/8timkgvsrat9tm2esko8zvtt99lzlpefum4snzazixaq"
+        ],
+        "twitter_handle": null
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "JOB / SOL",
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "base_token_address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "price_usd": 0.004847597252,
+      "reserve_usd": 247705.7545,
+      "volume_24h_usd": 1146692.15566009,
+      "fdv_usd": 4721989.46662741,
+      "pool_created_at": "2026-10-27T19:13:28Z",
+      "txns_24h": {
+        "buys": 10135,
+        "sells": 9937,
+        "unique_traders": 941
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 92,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 26,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 11
+        },
+        "age_hours": 974.8819488888889,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "DogWifJob",
+        "symbol": "JOB",
+        "gt_score": 49.05876623376623,
+        "websites": [
+          "https://dogwifjob.com"
+        ],
+        "twitter_handle": "dogwifjob_sol"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "AMC / USDC",
+      "address": "HUEUxykYVEuunvraaHSfqUewMMWjJSuBfTpmKKfpKmjP",
+      "base_token_address": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc",
+      "price_usd": 3.2728644809,
+      "reserve_usd": 72097.848,
+      "volume_24h_usd": 680064.057356872,
+      "fdv_usd": 378540.196474574,
+      "pool_created_at": "2026-10-07T00:36:21Z",
+      "txns_24h": {
+        "buys": 8189,
+        "sells": 6094,
+        "unique_traders": 2551
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 89,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 21,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 13
+        },
+        "age_hours": 1473.50056,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "AMC Entertainment - Backpack Securities",
+        "symbol": "AMC",
+        "gt_score": 66.75324675324676,
+        "websites": [
+          "https://backpack.exchange/stocks/amc"
+        ],
+        "twitter_handle": "Backpack"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "FIONA / SOL",
+      "address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "price_usd": 0.0002356008021,
+      "reserve_usd": 54034.5472,
+      "volume_24h_usd": 138653.034268256,
+      "fdv_usd": 231824.887022203,
+      "pool_created_at": "2026-11-19T20:53:29Z",
+      "txns_24h": {
+        "buys": 1773,
+        "sells": 1505,
+        "unique_traders": 853
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 88,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 21,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 12
+        },
+        "age_hours": 421.21500444444445,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Fiona the Hippo",
+        "symbol": "FIONA",
+        "gt_score": 76.2077922077922,
+        "websites": [],
+        "twitter_handle": "FionaHippoOG"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "PQC / SOL",
+      "address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "price_usd": 0.0001445645724,
+      "reserve_usd": 43385.3066,
+      "volume_24h_usd": 140043.195703314,
+      "fdv_usd": 138295.000346135,
+      "pool_created_at": "2026-10-08T02:44:04Z",
+      "txns_24h": {
+        "buys": 1860,
+        "sells": 1314,
+        "unique_traders": 809
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 84,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 16,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 13
+        },
+        "age_hours": 1447.371948888889,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "pqc.market",
+        "symbol": "PQC",
+        "gt_score": 62.71396753246753,
+        "websites": [
+          "https://pqc.market"
+        ],
+        "twitter_handle": "pqcmarket"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "QRL / SOL",
+      "address": "F5Y3cT58Mn7DBcoyrejuBRKmyRMH5VRKMWCiMm18aiNJ",
+      "base_token_address": "BwNHaRayn2cQ5L3bb8okcjkFUoNnuKdbSdS4noox1CsR",
+      "price_usd": 0.000101393548,
+      "reserve_usd": 172044.0351,
+      "volume_24h_usd": 16674519.5445797,
+      "fdv_usd": 101393.5479866,
+      "pool_created_at": "2026-12-07T07:28:14Z",
+      "txns_24h": {
+        "buys": 23739,
+        "sells": 11668,
+        "unique_traders": 2024
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 83,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 26,
+          "age": 7,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 15
+        },
+        "age_hours": 2.6358377777777777,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Quantum Resistant Ledger",
+        "symbol": "QRL",
+        "gt_score": 84.15584415584415,
+        "websites": [
+          "https://theqrl.org"
+        ],
+        "twitter_handle": "QRLedger"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "LAURA / SOL",
+      "address": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+      "base_token_address": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+      "price_usd": 0.00414569813,
+      "reserve_usd": 143623.9872,
+      "volume_24h_usd": 2337944.68640531,
+      "fdv_usd": 4139928.66674299,
+      "pool_created_at": "2026-12-07T00:45:46Z",
+      "txns_24h": {
+        "buys": 64285,
+        "sells": 35353,
+        "unique_traders": 9523
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 81,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 26,
+          "age": 12,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 8
+        },
+        "age_hours": 9.343615555555555,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Forever Laura",
+        "symbol": "LAURA",
+        "gt_score": 39.740259740259745,
+        "websites": [
+          "https://foreverlaura.world"
+        ],
+        "twitter_handle": "LauraMemeSOL"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Blip / WBTC",
+      "address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "base_token_address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+      "price_usd": 0.000465020671,
+      "reserve_usd": 64391.6793,
+      "volume_24h_usd": 3057144.92903175,
+      "fdv_usd": 440081.943748302,
+      "pool_created_at": "2026-12-06T12:26:44Z",
+      "txns_24h": {
+        "buys": 37118,
+        "sells": 25697,
+        "unique_traders": 9977
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 81,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 21,
+          "age": 12,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 13
+        },
+        "age_hours": 21.66083777777778,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Blip",
+        "symbol": "Blip",
+        "gt_score": 68.31168831168831,
+        "websites": [
+          "https://blipcards.app"
+        ],
+        "twitter_handle": "Blip_Cards"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "JIMMY / SOL",
+      "address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "price_usd": 0.0001394675682,
+      "reserve_usd": 34927.0747,
+      "volume_24h_usd": 96767.3635581436,
+      "fdv_usd": 130232.082456038,
+      "pool_created_at": "2026-11-23T21:11:11Z",
+      "txns_24h": {
+        "buys": 1510,
+        "sells": 1206,
+        "unique_traders": 701
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 79,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 16,
+          "age": 20,
+          "traders": 15,
+          "volume": 8,
+          "flow": 10,
+          "token_info": 10
+        },
+        "age_hours": 324.92000444444443,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Jimmy Rustles",
+        "symbol": "JIMMY",
+        "gt_score": 66.33766233766234,
+        "websites": [],
+        "twitter_handle": "JimmyRustlesSOL"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "duh / SOL",
+      "address": "3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6",
+      "base_token_address": "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
+      "price_usd": 0.0001950422465,
+      "reserve_usd": 36785.89,
+      "volume_24h_usd": 277345.107366012,
+      "fdv_usd": 189146.854848476,
+      "pool_created_at": "2026-11-10T18:20:18Z",
+      "txns_24h": {
+        "buys": 4131,
+        "sells": 3151,
+        "unique_traders": 1481
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 79,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 16,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 8
+        },
+        "age_hours": 639.76806,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "duh",
+        "symbol": "duh",
+        "gt_score": 30.571428571428573,
+        "websites": [
+          "https://x.com/i/communities/2036837604247626060"
+        ],
+        "twitter_handle": "duhscat"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "PumpFrog / SOL",
+      "address": "4jMyuPXzdcK9y2h3RZVNYLvyqvE1RighzCsbwQYVt6NR",
+      "base_token_address": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+      "price_usd": 0.002005358832,
+      "reserve_usd": 97433.2107,
+      "volume_24h_usd": 1365505.0394312,
+      "fdv_usd": 1998849.04109696,
+      "pool_created_at": "2026-12-07T02:11:40Z",
+      "txns_24h": {
+        "buys": 91334,
+        "sells": 78649,
+        "unique_traders": 6552
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 76,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 21,
+          "age": 12,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 8
+        },
+        "age_hours": 7.9119488888888885,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "PumpFrog",
+        "symbol": "PumpFrog",
+        "gt_score": 35.714285714285715,
+        "websites": [
+          "https://thepfrogz.site"
+        ],
+        "twitter_handle": "thepfrogz"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "SATINU / SOL",
+      "address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+      "base_token_address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+      "price_usd": 0.0005571875031,
+      "reserve_usd": 51970.4387,
+      "volume_24h_usd": 1411044.81721892,
+      "fdv_usd": 555521.365019203,
+      "pool_created_at": "2026-12-07T04:47:44Z",
+      "txns_24h": {
+        "buys": 62547,
+        "sells": 29504,
+        "unique_traders": 6162
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 71,
+        "band": "Lower (relative)",
+        "parts": {
+          "liquidity": 21,
+          "age": 7,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 8
+        },
+        "age_hours": 5.3108377777777775,
+        "token_info_scored": true
+      },
+      "token_info": {
+        "name": "Satoshi Inu",
+        "symbol": "SATINU",
+        "gt_score": 35.714285714285715,
+        "websites": [
+          "https://satinuz.space"
+        ],
+        "twitter_handle": "satinuz"
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "MEME / SOL",
+      "address": "jHANpdyXRVPzZ8VX7PYWJk2ACNBhYerPhSv2SuqWfe2",
+      "base_token_address": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+      "price_usd": 0.000664921161,
+      "reserve_usd": 56780.8444,
+      "volume_24h_usd": 1327068.78268367,
+      "fdv_usd": 661142.611014022,
+      "pool_created_at": "2026-12-07T04:30:37Z",
+      "txns_24h": {
+        "buys": 117998,
+        "sells": 48999,
+        "unique_traders": 10725
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 63,
+        "band": "Elevated",
+        "parts": {
+          "liquidity": 21,
+          "age": 7,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 5.5961155555555555,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "BITCOINER / WBTC",
+      "address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "base_token_address": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+      "price_usd": 0.0002163321571,
+      "reserve_usd": 42832.6419,
+      "volume_24h_usd": 3677763.20172506,
+      "fdv_usd": 214997.415307427,
+      "pool_created_at": "2026-12-07T01:03:45Z",
+      "txns_24h": {
+        "buys": 45862,
+        "sells": 32264,
+        "unique_traders": 9966
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 63,
+        "band": "Elevated",
+        "parts": {
+          "liquidity": 16,
+          "age": 12,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 9.043893333333333,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "QBTC / SOL",
+      "address": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+      "base_token_address": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+      "price_usd": 0.0001707339778,
+      "reserve_usd": 27032.3851,
+      "volume_24h_usd": 324049.62963729,
+      "fdv_usd": 168450.402335384,
+      "pool_created_at": "2026-12-06T16:47:42Z",
+      "txns_24h": {
+        "buys": 5411,
+        "sells": 2566,
+        "unique_traders": 2236
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 63,
+        "band": "Elevated",
+        "parts": {
+          "liquidity": 16,
+          "age": 12,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 17.311393333333335,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "BRUH / SOL",
+      "address": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+      "base_token_address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "price_usd": 0.0001073420994,
+      "reserve_usd": 25932.8839,
+      "volume_24h_usd": 461270.473557552,
+      "fdv_usd": 106277.201629153,
+      "pool_created_at": "2026-11-07T04:30:43Z",
+      "txns_24h": {
+        "buys": 2358,
+        "sells": 20515,
+        "unique_traders": 20190
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 61,
+        "band": "Elevated",
+        "parts": {
+          "liquidity": 16,
+          "age": 20,
+          "traders": 15,
+          "volume": 10,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 725.5944488888889,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Next / PUMP",
+      "address": "Wq64H4VQGoo2bpcbGsuWUbMKNqkjjioBUr99PqRjNDj",
+      "base_token_address": "8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump",
+      "price_usd": 0.00002457844164,
+      "reserve_usd": 11990.5403,
+      "volume_24h_usd": 687487.844628894,
+      "fdv_usd": 24578.4416399999,
+      "pool_created_at": "2026-12-07T05:12:00Z",
+      "txns_24h": {
+        "buys": 11206,
+        "sells": 8379,
+        "unique_traders": 3078
+      },
+      "sources": [
+        "megafilter"
+      ],
+      "score_detail": {
+        "score": 53,
+        "band": "Elevated",
+        "parts": {
+          "liquidity": 11,
+          "age": 7,
+          "traders": 15,
+          "volume": 10,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 4.906393333333333,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Eichess / SOL",
+      "address": "8FDUNVyVRgqs6JWf38B23DtjjtvzvV2vqv8MZ6wdnMCC",
+      "base_token_address": "3UkgMGc8BFifL4i1B2aqifCRGH2tisR2ePt26rHkmoon",
+      "price_usd": 0.012146030049107765,
+      "reserve_usd": 88010.6303,
+      "volume_24h_usd": 8093.8005568096,
+      "fdv_usd": 48584.1202,
+      "pool_created_at": "2026-12-07T10:03:04Z",
+      "txns_24h": {
+        "buys": 96,
+        "sells": 18,
+        "unique_traders": 96
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 45,
+        "band": "Elevated",
+        "parts": {
+          "liquidity": 21,
+          "age": 0,
+          "traders": 12,
+          "volume": 6,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.055282222222222226,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "STC / SOL",
+      "address": "8x27BfeHydrxzugFnaEVZpviMpc2roTtMK7tunX9G5SY",
+      "base_token_address": "5gC6WnnDifdqJf2XmiSESoGoPMw2hBJ9yNrCb7ZXt4Sg",
+      "price_usd": 0.0000016909353506618077,
+      "reserve_usd": 14681.0369,
+      "volume_24h_usd": 27290.8342640894,
+      "fdv_usd": 46323.40396,
+      "pool_created_at": "2026-12-07T10:03:17Z",
+      "txns_24h": {
+        "buys": 268,
+        "sells": 268,
+        "unique_traders": 160
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 44,
+        "band": "High",
+        "parts": {
+          "liquidity": 11,
+          "age": 0,
+          "traders": 15,
+          "volume": 8,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05167111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "龙井 / SOL",
+      "address": "GXJPcg9cnLQqi3jj6NCWJjb5SX9Rg1sgQVyUZFrHQRc7",
+      "base_token_address": "5JX7F2NPAf67ZktiNjERQAvwaoTc4sAuPLwUeZScpQUr",
+      "price_usd": 0.00005212472375168617,
+      "reserve_usd": 11296.6034,
+      "volume_24h_usd": 2209.5987412284,
+      "fdv_usd": 46250.47728,
+      "pool_created_at": "2026-12-07T10:03:48Z",
+      "txns_24h": {
+        "buys": 13,
+        "sells": 4,
+        "unique_traders": 15
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 27,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 11,
+          "age": 0,
+          "traders": 6,
+          "volume": 4,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.04306,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "STC / WBTC",
+      "address": "FzubR4eGMxVFSDrNQ53k46LghX1XWCh4cB81UDqzMBhe",
+      "base_token_address": "GkAGcUBxG1QyLcDHrL6nripBNMwJPDzpEmyThbEETCH",
+      "price_usd": 0.0000030157204957747723,
+      "reserve_usd": 2764.5556,
+      "volume_24h_usd": 1345.6019520894,
+      "fdv_usd": 3015.720496,
+      "pool_created_at": "2026-12-07T10:03:06Z",
+      "txns_24h": {
+        "buys": 14,
+        "sells": 7,
+        "unique_traders": 12
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 23,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 6,
+          "volume": 4,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.054726666666666667,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "$SLOP / SOL",
+      "address": "CKTSRcgvCfF5NnUQmbX7jrJ5BroGT5tUEtckFmP63eN4",
+      "base_token_address": "4GfzrKq8e42Hwbfg8QsyAxTDe1DWJuRQmgDiXHukuYpV",
+      "price_usd": 0.000020836952784489386,
+      "reserve_usd": 20233.8042,
+      "volume_24h_usd": 641.9696993809,
+      "fdv_usd": 21046.23278,
+      "pool_created_at": "2026-12-07T10:04:01Z",
+      "txns_24h": {
+        "buys": 9,
+        "sells": 2,
+        "unique_traders": 9
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 22,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 11,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.03944888888888889,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "MrBeast / SOL",
+      "address": "6HxBML8WYxar4WVBX7441FngM9WhrdVENnXzX6CjAZsM",
+      "base_token_address": "EA6HJ2D2yn7oXpRUM2X27Eb9Urx1KtCVWTKWvT58pump",
+      "price_usd": 0.0000017739976466581806,
+      "reserve_usd": 1406.2233,
+      "volume_24h_usd": 1257.5242688252,
+      "fdv_usd": 1773.997647,
+      "pool_created_at": "2026-12-07T10:03:04Z",
+      "txns_24h": {
+        "buys": 13,
+        "sells": 4,
+        "unique_traders": 13
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 19,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 6,
+          "volume": 4,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.055282222222222226,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "MSTR / WBTC",
+      "address": "DU5mbfroT92UBezuoFsmebdu4xRSFiVy2uGo8e1C6h74",
+      "base_token_address": "CfZY1EdLTMrEJmLkDGYdJE4C8nd5ai6Fny5yGQCzpump",
+      "price_usd": 0.0000029026537940955255,
+      "reserve_usd": 2300.5876,
+      "volume_24h_usd": 3081.7650192027,
+      "fdv_usd": 3018.653483,
+      "pool_created_at": "2026-12-07T10:02:35Z",
+      "txns_24h": {
+        "buys": 20,
+        "sells": 26,
+        "unique_traders": 22
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 19,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 6,
+          "volume": 4,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.06333777777777778,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "song / SOL",
+      "address": "4DPwiSiuV4x87PceaKXa6u5rQY29LgKNyfLvsVtUoreC",
+      "base_token_address": "GHNeSmxzX3n1iS2zR3pK6j4T7veqvquLRpnURNhGpump",
+      "price_usd": 0.0000027598140239838203,
+      "reserve_usd": 2168.4552,
+      "volume_24h_usd": 125.4690840735,
+      "fdv_usd": 5519.628048,
+      "pool_created_at": "2026-12-07T10:02:50Z",
+      "txns_24h": {
+        "buys": 8,
+        "sells": 5,
+        "unique_traders": 6
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 18,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05917111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Samsung / SOL",
+      "address": "DTLvpLwKHwCWvopD4SowcB3AJdwrMu7ScRuxyFmfX5GN",
+      "base_token_address": "DzWtjh8kn5hoc7Ht2HCbYAwTkzzFVU465VCAMrzPutLr",
+      "price_usd": 0.000001776786057954355,
+      "reserve_usd": 1413.6698,
+      "volume_24h_usd": 301.4079813365,
+      "fdv_usd": 1773.320714,
+      "pool_created_at": "2026-12-07T10:04:09Z",
+      "txns_24h": {
+        "buys": 11,
+        "sells": 2,
+        "unique_traders": 10
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 17,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 6,
+          "volume": 2,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.037226666666666665,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "ULTRA / SOL",
+      "address": "5ZnW6GiBWVqXxEa6pEEJHxQTj4yJ2rk539L7kzwb9yEE",
+      "base_token_address": "FQusdAuYinE2zSPRyS2h8U8F4Rvw3Bdwf3Cdx52kpump",
+      "price_usd": 0.0000029915392138729288,
+      "reserve_usd": 2342.9936,
+      "volume_24h_usd": 107.384908417,
+      "fdv_usd": 5983.078428,
+      "pool_created_at": "2026-12-07T10:03:47Z",
+      "txns_24h": {
+        "buys": 5,
+        "sells": 3,
+        "unique_traders": 3
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 16,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.04333777777777778,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "DOGE PAID / SOL",
+      "address": "497f6N13YDYHzS9RcJD7dhBNSV2Cf5ZM7MVbEP2m8i3V",
+      "base_token_address": "CAobmkmiBjCkoXjKaTK2YFTenooqQcm9zBgxWATepump",
+      "price_usd": 0.0000030414851062101294,
+      "reserve_usd": 2387.3148,
+      "volume_24h_usd": 86.4984304045,
+      "fdv_usd": 6082.970212,
+      "pool_created_at": "2026-12-07T10:03:17Z",
+      "txns_24h": {
+        "buys": 5,
+        "sells": 2,
+        "unique_traders": 4
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05167111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Samsung / SOL",
+      "address": "9uEFZMhoQRQt8tMo8gKNJujgtfjV9K3L5oDoFuennq57",
+      "base_token_address": "7VbKH3896GcRrmYePcXKBCd2Hr83TDqgYEyNgkCowH3q",
+      "price_usd": 0.0000017736744489367832,
+      "reserve_usd": 1403.8803,
+      "volume_24h_usd": 288.3114873433,
+      "fdv_usd": 1773.674449,
+      "pool_created_at": "2026-12-07T10:03:01Z",
+      "txns_24h": {
+        "buys": 9,
+        "sells": 1,
+        "unique_traders": 9
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 11,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 3,
+          "token_info": 0
+        },
+        "age_hours": 0.05611555555555556,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "SVAI / SOL",
+      "address": "7TWT51VY2XTNJ3EgyrVZfDJyu2nmdyMZK1v9HhUQ5Pdh",
+      "base_token_address": "7Aet8EqAvoQwGxNDNpzH9qf8uQ6TaZgPtdhcm7Spump",
+      "price_usd": 0.0000017675305288597929,
+      "reserve_usd": 1573.8046,
+      "volume_24h_usd": 799.7640382861,
+      "fdv_usd": 1767.530529,
+      "pool_created_at": "2026-12-07T10:03:22Z",
+      "txns_24h": {
+        "buys": 2,
+        "sells": 8,
+        "unique_traders": 2
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 9,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 2,
+          "flow": 3,
+          "token_info": 0
+        },
+        "age_hours": 0.05028222222222222,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "MSTR / MSTRx",
+      "address": "GbPQEF2maa5RXGa4PVJweZCRbzKQHrpJ6g2V2N6mQ6ae",
+      "base_token_address": "7p4XUCUYkS7QdtbBA6WbsmU9qd2Ve4vAopSPoooVUnjx",
+      "price_usd": 0.0000029188128525030282,
+      "reserve_usd": 2584.8107,
+      "volume_24h_usd": 647.6104058383,
+      "fdv_usd": 2918.812853,
+      "pool_created_at": "2026-12-07T10:03:08Z",
+      "txns_24h": {
+        "buys": 2,
+        "sells": 4,
+        "unique_traders": 2
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 9,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 2,
+          "flow": 3,
+          "token_info": 0
+        },
+        "age_hours": 0.054171111111111114,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Samsung / SOL",
+      "address": "EMbhXpRWdgLc3JvKhcws6ikfy6QfLTzWUtj1w2VSVJQN",
+      "base_token_address": "7uPpnuk6hevKbTmMmcUmryvmDbA2sLG4vaWiHRjzvsoz",
+      "price_usd": 0.0000017743628437165955,
+      "reserve_usd": 1407.1464,
+      "volume_24h_usd": 289.2203443552,
+      "fdv_usd": 1774.362844,
+      "pool_created_at": "2026-12-07T10:03:47Z",
+      "txns_24h": {
+        "buys": 10,
+        "sells": 1,
+        "unique_traders": 9
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 8,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.04333777777777778,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "Samsung / SOL",
+      "address": "CH5Wu6rz13yKedZAUKAdgB6dcNLn5AExHcVHDr6YiukP",
+      "base_token_address": "BKvxmWVktfMDswUyf5UY8hTRYKc8ZkdCs4omvUgh3ZqQ",
+      "price_usd": 0.0000017748344699326755,
+      "reserve_usd": 1404.7938,
+      "volume_24h_usd": 288.9175200083,
+      "fdv_usd": 1774.83447,
+      "pool_created_at": "2026-12-07T10:03:26Z",
+      "txns_24h": {
+        "buys": 10,
+        "sells": 1,
+        "unique_traders": 9
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 8,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.04917111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "MSTR / MSTRx",
+      "address": "BEHxqich11ivJxYKbXPv1u4xKkHLM41PJ2MvcXa9jVVP",
+      "base_token_address": "EeBywkfCu3qXR9T7foXjDpBrRRpG8C5mpzamXSh9FcHZ",
+      "price_usd": 0.000002839094212635752,
+      "reserve_usd": 2394.73560189438,
+      "volume_24h_usd": 192.9077755149,
+      "fdv_usd": 3191.790194,
+      "pool_created_at": "2026-12-07T10:04:06Z",
+      "txns_24h": {
+        "buys": 2,
+        "sells": 0,
+        "unique_traders": 2
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 6,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 2,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.03806,
+        "token_info_scored": false
+      },
+      "trap_reasons": [],
+      "trap": false
+    },
+    {
+      "name": "GIGACAT / SOL",
+      "address": "HFAVWaor8qjNRZT9rcPjqao5p4u9AkTtbn5GWnWQ2QPi",
+      "base_token_address": "cfWKqrj8574PQ1drWwbrz9XRjb5jxCwDhZyPPo2pump",
+      "price_usd": 2.044027189003775e-7,
+      "reserve_usd": 313.661,
+      "volume_24h_usd": 776.4571257676,
+      "fdv_usd": 1463.5459218,
+      "pool_created_at": "2026-12-07T10:03:47Z",
+      "txns_24h": {
+        "buys": 59,
+        "sells": 37,
+        "unique_traders": 19
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 18,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 6,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.04333777777777778,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $314 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "GIGACAT / SOL",
+      "address": "9Uf1S7DTnfK6u7Pt5nKX2Ytg4hSGe9ePuFUKeXT6CS1W",
+      "base_token_address": "HJ6qU7EGEFev9fnN2tPXuVjEEzeuHvH5tay9bbF2pump",
+      "price_usd": 3.7933372332870084e-8,
+      "reserve_usd": 81.4666,
+      "volume_24h_usd": 392.6046745967,
+      "fdv_usd": 75.86674466,
+      "pool_created_at": "2026-12-07T10:02:58Z",
+      "txns_24h": {
+        "buys": 74,
+        "sells": 51,
+        "unique_traders": 16
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 18,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 6,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05694888888888889,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $81 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "TREND / SOL",
+      "address": "DpEGJpBicEoTNNTp3LQTRw3tqCnyEokLnqL2qsGjah16",
+      "base_token_address": "FXMeSch1pfrgD27H23H521kFwNieuRCXtP6yx22Bpump",
+      "price_usd": 4.021501708624793e-9,
+      "reserve_usd": 4.57917660279081,
+      "volume_24h_usd": 8.5610821476,
+      "fdv_usd": 84.59679652,
+      "pool_created_at": "2026-12-07T10:04:17Z",
+      "txns_24h": {
+        "buys": 17,
+        "sells": 7,
+        "unique_traders": 14
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 17,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 6,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.03500444444444444,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $4.58 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "STC / SOL",
+      "address": "69mpNahuvyJizseddeTYWfg1VUDZNcJhkcJyRTut3W5J",
+      "base_token_address": "5gC6WnnDifdqJf2XmiSESoGoPMw2hBJ9yNrCb7ZXt4Sg",
+      "price_usd": 0.000005775465862514099,
+      "reserve_usd": 0.2192,
+      "volume_24h_usd": 0.2356716834,
+      "fdv_usd": 5775.465863,
+      "pool_created_at": "2026-12-07T10:03:17Z",
+      "txns_24h": {
+        "buys": 12,
+        "sells": 5,
+        "unique_traders": 11
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 17,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 6,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05167111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $0.22 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "$SLOP / SOL",
+      "address": "9mp3NRfRLDeHsjKGipdEvcfZX1CghBZft7BW6SwgdnJ8",
+      "base_token_address": "4Nxw8dRyDfHmr87g7V8EusbyqWgmBNmuN6wVAVS2ur8x",
+      "price_usd": 1.619673883862269e-9,
+      "reserve_usd": 1.4391,
+      "volume_24h_usd": 81.9619960891,
+      "fdv_usd": 1.619673884,
+      "pool_created_at": "2026-12-07T10:03:01Z",
+      "txns_24h": {
+        "buys": 9,
+        "sells": 4,
+        "unique_traders": 12
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 17,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 6,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05611555555555556,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $1.44 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "$SLJK / SOL",
+      "address": "Hecm5QxPXT7xRooXN4ygsWjce1A2dsteKctTm8JKHxic",
+      "base_token_address": "Nf89bWXfkhermmFr8PjLRL3LU3P3rqfhFW9GWZ8pump",
+      "price_usd": 0.0000026979411804936897,
+      "reserve_usd": 2154.70382563292,
+      "volume_24h_usd": 12.6018071809,
+      "fdv_usd": 5388.276872,
+      "pool_created_at": "2026-12-07T10:04:16Z",
+      "txns_24h": {
+        "buys": 2,
+        "sells": 1,
+        "unique_traders": 2
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.03528222222222222,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "FERSPE / SOL",
+      "address": "4FDcNmMyGEQ6Nw9E8NjXCDsnmb6x8sNb7atgvm58uEki",
+      "base_token_address": "HdK753kQCjBg2mk3iNRRXiTuwntdBesjmEdp9yYHpump",
+      "price_usd": 0.0000017550608288837706,
+      "reserve_usd": 1391.93874345029,
+      "volume_24h_usd": 12.1854158056,
+      "fdv_usd": 3510.121658,
+      "pool_created_at": "2026-12-07T10:03:49Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 1,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.04278222222222222,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "FHC / SOL",
+      "address": "2mPmyv3qmtFsdsd8LHvzzBHdYm5mmQtz6rVYZ87ioiWs",
+      "base_token_address": "89ByZ3YhJzWt41iTiHSr8exZq3gzrQ5NFXgRHKXwpump",
+      "price_usd": 3.880470982476388e-7,
+      "reserve_usd": 536.6469,
+      "volume_24h_usd": 261.0748126169,
+      "fdv_usd": 776.0941964,
+      "pool_created_at": "2026-12-07T10:03:20Z",
+      "txns_24h": {
+        "buys": 41,
+        "sells": 41,
+        "unique_traders": 9
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05083777777777778,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $537 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "king / SOL",
+      "address": "5rwvz7DGCLVUKoZjcRarT7djqKwsmMHwpoKHAT1St3mw",
+      "base_token_address": "33i2rvxNiNii6TYfk2c8DorYKQYQFjNUqTWbyFskpump",
+      "price_usd": 2.7237639260597345e-7,
+      "reserve_usd": 187.5027,
+      "volume_24h_usd": 234.5811915887,
+      "fdv_usd": 544.7527852,
+      "pool_created_at": "2026-12-07T10:03:09Z",
+      "txns_24h": {
+        "buys": 50,
+        "sells": 52,
+        "unique_traders": 7
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.053893333333333335,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $188 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "GM / SOL",
+      "address": "7XTExMt1MEePZADYBXifWgwFxfPfRK4c7UpYsh3eQv5r",
+      "base_token_address": "ENWDbuyPRGuSFdD5gN9n8Su7pU8tjhE92GPUxCXdpump",
+      "price_usd": 5.325583096187729e-8,
+      "reserve_usd": 43.2761,
+      "volume_24h_usd": 214.7841115336,
+      "fdv_usd": 106.51166192,
+      "pool_created_at": "2026-12-07T10:02:56Z",
+      "txns_24h": {
+        "buys": 45,
+        "sells": 49,
+        "unique_traders": 8
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 3,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.05750444444444444,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $43 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "FOG / SOL",
+      "address": "BCD9tSnfjKJPMBwpieui3oqRvWq9Duu5XDYkfsBnzVX2",
+      "base_token_address": "28ZBTFJeAjYhP8KpBWZH8tuHBQGUJ2gYnZBzShC5pump",
+      "price_usd": 0.0000017557901030286386,
+      "reserve_usd": 1392.51713077461,
+      "volume_24h_usd": 12.3686307684,
+      "fdv_usd": 1755.790103,
+      "pool_created_at": "2026-12-07T10:02:34Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 1,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 15,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.06361555555555555,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "ELIZABETH / SOL",
+      "address": "HsgsVR3mCyqmeJAERYu8Ckp7RnG9RkPbWBK9uhZSykwn",
+      "base_token_address": "AYYSgFKKn2ES7yyN48HmhwLeaUh6LMpNprUkrd9Qpump",
+      "price_usd": 0.0000010719803580572253,
+      "reserve_usd": 870.6077,
+      "volume_24h_usd": 303.5711269288,
+      "fdv_usd": 2143.960716,
+      "pool_created_at": "2026-12-07T10:03:57Z",
+      "txns_24h": {
+        "buys": 8,
+        "sells": 8,
+        "unique_traders": 4
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 13,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 1,
+          "volume": 2,
+          "flow": 10,
+          "token_info": 0
+        },
+        "age_hours": 0.04056,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $871 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "龙井 / SOL",
+      "address": "E48Tm55dXorkEcnw6fF13pFQW5GxZmT2Ed7m2vjMN92F",
+      "base_token_address": "5JX7F2NPAf67ZktiNjERQAvwaoTc4sAuPLwUeZScpQUr",
+      "price_usd": 0.00005233901905398701,
+      "reserve_usd": 0.8697,
+      "volume_24h_usd": 1.0367340146,
+      "fdv_usd": 52354.00452,
+      "pool_created_at": "2026-12-07T10:03:38Z",
+      "txns_24h": {
+        "buys": 5,
+        "sells": 1,
+        "unique_traders": 6
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 10,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 3,
+          "volume": 1,
+          "flow": 6,
+          "token_info": 0
+        },
+        "age_hours": 0.045837777777777776,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $0.87 is under the $1,000 floor"
+      ],
+      "trap": true
+    },
+    {
+      "name": "MrBeast / SOL",
+      "address": "6tXEZt8jodjRPkKGW1vSzLMU9BwqF3Hpk441Tv3nHpMa",
+      "base_token_address": "GW1YN1aqKbqDiSAfEdqozvy9MsddgGuQNCtVJUiRpump",
+      "price_usd": 0.000003112623208942755,
+      "reserve_usd": 2260.04598631162,
+      "volume_24h_usd": 0.6186519011,
+      "fdv_usd": 3088.898334,
+      "pool_created_at": "2026-12-07T10:04:24Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.03306,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "SAVPIR / SOL",
+      "address": "FFodssY3zyNGEMPfshHHgTxe87T3kEFV6Xsn1KBHknbN",
+      "base_token_address": "5iSJWxZrqJQ5KHty8ca8TSTokrVXExBzCgkEiKSvpump",
+      "price_usd": 0.0000031766651897100125,
+      "reserve_usd": 2489.54778463478,
+      "volume_24h_usd": 24.3832972011,
+      "fdv_usd": 3548.05267,
+      "pool_created_at": "2026-12-07T10:04:19Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.03444888888888889,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "MasChad / SOL",
+      "address": "BEDopzc47nWak6ykqSKN8RGQr8eG8o1Zu2EqEbUtBoRi",
+      "base_token_address": "2Ghuf57bo1LytNS7s8qMVvbQJ5AcZXRv61kfLhEZpump",
+      "price_usd": 0.0000017518552388374474,
+      "reserve_usd": 1389.39638992198,
+      "volume_24h_usd": 1.2344195599,
+      "fdv_usd": 1751.855239,
+      "pool_created_at": "2026-12-07T10:04:14Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.03583777777777778,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "BTC / SOL",
+      "address": "Di8ZZN6yj3sWmWNfdruQ1uMzz1zJNez9X7HZNgSoqzk1",
+      "base_token_address": "i1FQ4xWwZJY3GoPJyHDLJqvuw3aKNtas6Qm2gNJpump",
+      "price_usd": 0.0000017618292034966952,
+      "reserve_usd": 1397.30674129323,
+      "volume_24h_usd": 12.3659376874,
+      "fdv_usd": 1761.829203,
+      "pool_created_at": "2026-12-07T10:04:11Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.03667111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "STC / SOL",
+      "address": "FPXGbmQKBKADY9KrNtiiQFuabRR1bFdukR3H9T81oP2j",
+      "base_token_address": "GXjUF5U3MrTy4BLpXzkQz6uAv2t47UqZy9xrtHTPJxq5",
+      "price_usd": 0.0000017493926998240256,
+      "reserve_usd": 1387.44335023043,
+      "volume_24h_usd": 0.0006256992463,
+      "fdv_usd": 1749.3927,
+      "pool_created_at": "2026-12-07T10:03:58Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.04028222222222222,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "STC / SOL",
+      "address": "DSMfdRtsHaWWKF7Jx7a7cxC8VcrpGUqPEwjijv71ziXn",
+      "base_token_address": "6WJHjCLT4fAXd4gKJwxLQ1aU9Zz2TYt6CCk3hEJ7RLe1",
+      "price_usd": 0.0000017493926998240256,
+      "reserve_usd": 1387.44335023043,
+      "volume_24h_usd": 0.0006256992463,
+      "fdv_usd": 1749.3927,
+      "pool_created_at": "2026-12-07T10:03:57Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.04056,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "MSKGAMES / NEURALINK",
+      "address": "HA1foLLRtCT2s6SLiJRFCg2jhXBGqsC2YQDDgxU2F3XK",
+      "base_token_address": "DrznKXjZNUZRukGcXamX9bKtzFTFkBdPNkAojJfipump",
+      "price_usd": 0.000003051210814018,
+      "reserve_usd": 2417.58336986159,
+      "volume_24h_usd": 1.2011841604,
+      "fdv_usd": 3051.210814,
+      "pool_created_at": "2026-12-07T10:03:42Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.044726666666666665,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "STC / SOL",
+      "address": "Eewg2cxuZD4wsSeCjoL7bZxCJru4reg43qHXEXuS8FVC",
+      "base_token_address": "F1PYQp8U98hSeWEr5qaFygsPgEJENBt78S9cKASjwj8K",
+      "price_usd": 0.0000017490304001926511,
+      "reserve_usd": 1387.15601039279,
+      "volume_24h_usd": 0.0006255696638,
+      "fdv_usd": 1749.0304,
+      "pool_created_at": "2026-12-07T10:03:30Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 5,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 3,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.04806,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "龙井 / SOL",
+      "address": "CxAFWCLFMv3J68ZBTdxDbr1yWUe8covVgJBEhApRZkwB",
+      "base_token_address": "5JX7F2NPAf67ZktiNjERQAvwaoTc4sAuPLwUeZScpQUr",
+      "price_usd": 1.5665132395277263e-10,
+      "reserve_usd": 0,
+      "volume_24h_usd": 0.03117395826,
+      "fdv_usd": 0.156651324,
+      "pool_created_at": "2026-12-07T10:03:38Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 2,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.045837777777777776,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $0.00 is under the $1,000 floor",
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    },
+    {
+      "name": "STC / SOL",
+      "address": "6sTLc9RBHco88E5ZBkUrZ2ziPY7JfHnSWh6Y43L4QzPA",
+      "base_token_address": "5gC6WnnDifdqJf2XmiSESoGoPMw2hBJ9yNrCb7ZXt4Sg",
+      "price_usd": 2.822453625342346e-11,
+      "reserve_usd": 0,
+      "volume_24h_usd": 0.005616744838,
+      "fdv_usd": 0.02822453625,
+      "pool_created_at": "2026-12-07T10:03:17Z",
+      "txns_24h": {
+        "buys": 1,
+        "sells": 0,
+        "unique_traders": 1
+      },
+      "sources": [
+        "geckoterminal_new_pools"
+      ],
+      "score_detail": {
+        "score": 2,
+        "band": "Extreme",
+        "parts": {
+          "liquidity": 0,
+          "age": 0,
+          "traders": 1,
+          "volume": 1,
+          "flow": 0,
+          "token_info": 0
+        },
+        "age_hours": 0.05167111111111111,
+        "token_info_scored": false
+      },
+      "trap_reasons": [
+        "liquidity $0.00 is under the $1,000 floor",
+        "no meaningful trading activity in the data returned"
+      ],
+      "trap": true
+    }
+  ],
+  "notes": [
+    "Megafilter returned 40 Solana pools across pages 1–2.",
+    "GeckoTerminal new_pools returned 40 Solana pools across pages 1–2.",
+    "Candidate set after dedupe/newest-first cap: 60 pools.",
+    "Token info retrieved for 15 of the top 15 candidates."
+  ]
+}
